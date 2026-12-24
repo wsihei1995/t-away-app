@@ -1,11 +1,11 @@
 {
-  "name": "T-AWAY 天水圍人車隊",
+  "name": "天水圍人車隊 T-AWAY",
   "short_name": "T-AWAY",
-  "lang": "zh-Hant-HK",
-  "start_url": "./index.html",
-  "scope": "./",
+  "description": "天水圍及圍村街坊外賣平台",
+  "start_url": "./",
   "display": "standalone",
-  "background_color": "#f7f8f3",
-  "theme_color": "#10231d",
-  "description": "天水圍街坊外賣及配送平台"
+  "background_color": "#fffdf9",
+  "theme_color": "#ff6b35",
+  "lang": "zh-Hant",
+  "icons": []
 }
